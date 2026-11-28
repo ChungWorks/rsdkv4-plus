@@ -31,46 +31,46 @@ void API_Discord_SetAppID() {
     
     switch(Engine.gameType) {
         case GAME_SONIC1:
-            API_DISCORD_CLIENT_ID = 1375908654053593238; // Sonic 1 ID
+            API_DISCORD_CLIENT_ID = 1485407803324633219; // Sonic 1 ID
             break;
         case GAME_SONIC2:
-            API_DISCORD_CLIENT_ID = 1375909546874114209; // Sonic 2 ID
+            API_DISCORD_CLIENT_ID = 1485407803324633219; // Sonic 2 ID
             break;
         case GAME_SONIC3:
-            API_DISCORD_CLIENT_ID = 1375912145161683024; // Sonic 3 ID
+            API_DISCORD_CLIENT_ID = 1485407803324633219; // Sonic 3 ID
             break;
         case GAME_SONICCD:
-            API_DISCORD_CLIENT_ID = 1375916146154410145; // Sonic CD ID
+            API_DISCORD_CLIENT_ID = 1485407803324633219; // Sonic CD ID
             break;
         case GAME_SONICNEXUS:
-            API_DISCORD_CLIENT_ID = 1375918952357826662; // Sonic Nexus ID
+            API_DISCORD_CLIENT_ID = 1485407803324633219; // Sonic Nexus ID
             break;
         case GAME_SONICDUELOFFATES:
-            API_DISCORD_CLIENT_ID = 1375919192959746128; // Duel of Fates ID
+            API_DISCORD_CLIENT_ID = 1485407803324633219; // Duel of Fates ID
             break;
         case GAME_SONICESSENCE:
-            API_DISCORD_CLIENT_ID = 1383571039681777765; // Essence ID
+            API_DISCORD_CLIENT_ID = 1485407803324633219; // Essence ID
             break;
         case GAME_PROJECT_SAP:
-            API_DISCORD_CLIENT_ID = 1453058404892283130; // Project SAP ID
+            API_DISCORD_CLIENT_ID = 1485407803324633219; // Project SAP ID
             break;
         case GAME_SONIC1FOREVER:
-            API_DISCORD_CLIENT_ID = 1465393302542225520; // Sonic 1 Forever ID
+            API_DISCORD_CLIENT_ID = 1485407803324633219; // Sonic 1 Forever ID
             break;
         case GAME_SONIC2ABSOLUTE:
-            API_DISCORD_CLIENT_ID = 1465394176609878254; // Sonic 2 Absolute ID
+            API_DISCORD_CLIENT_ID = 1485407803324633219; // Sonic 2 Absolute ID
             break;
         case GAME_SONICCDINFINITE:
-            API_DISCORD_CLIENT_ID = 1465394543561277717; // Sonic CD Infinite ID
+            API_DISCORD_CLIENT_ID = 1485407803324633219; // Sonic CD Infinite ID
             break;
         case GAME_ANATC:
-            API_DISCORD_CLIENT_ID = 1465394350929477682; // A Night at the Casino ID
+            API_DISCORD_CLIENT_ID = 1485407803324633219; // A Night at the Casino ID
             break;
         case GAME_FNATF:
-            API_DISCORD_CLIENT_ID = 1487952185261035641; // Five Nights at Team Forever ID
+            API_DISCORD_CLIENT_ID = 1485407803324633219; // Five Nights at Team Forever ID
             break;
         default:
-            API_DISCORD_CLIENT_ID = 1375887146057076747; // Default to V4+ ID
+            API_DISCORD_CLIENT_ID = 1485407803324633219; // Default to V4+ ID
             break;
     }
 }
