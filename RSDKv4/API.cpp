@@ -7,7 +7,7 @@
 discord::Core *__discord = {};
 discord::Activity __activity = {};
 discord::ActivityAssets __assets = {};
-uint64_t API_DISCORD_CLIENT_ID = 1375887146057076747; // Default to v4+ ID
+uint64_t API_DISCORD_CLIENT_ID = 1485407803324633219; // Default to v4+ ID
 bool RPCUpdated = true;
 int RPCRatePause = 0;
 
