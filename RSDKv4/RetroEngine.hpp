@@ -584,4 +584,5 @@ public:
 extern RetroEngine Engine;
 
 void UpdateCursorVisibility(const SDL_Event* event);
+void TakeScreenshot();
 #endif // !RETROENGINE_H
