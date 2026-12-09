@@ -1,3 +1,7 @@
+> [!WARNING]  
+> # THIS REPO IS SPECIFICALLY USED FOR CHUNGWORKS GAMES.
+> Please use the original rsdkv4+ repo instead of this:,3
+> 
 ![](header.png?raw=true)
 
 A complete decompilation of Retro Engine v4 and the menus from Sonic 1 and 2 (2013).
