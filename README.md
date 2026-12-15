@@ -1,6 +1,6 @@
 > [!WARNING]  
 > # THIS REPO IS SPECIFICALLY USED FOR CHUNGWORKS GAMES.
-> Please use the original rsdkv4+ repo instead of this:,3
+> Please use the original [rsdkv4+](https://github.com/prodnw/rsdkv4-plus) repo instead of this.
 > 
 ![](header.png?raw=true)
 
@@ -97,7 +97,7 @@ This project is a fork of RSDKv4, which was used to develop the mobile remakes o
 ## The link below is a link which leads to a fork of the RSDK Wiki, featuring documentation on v4+. If you wish to use this engine then please take a look at what we have to offer. Do note that it is still WIP and will be updated overtime.
 https://prodnw.github.io/RSDK-Modding-Wiki-v4-Plus/
 
-# Fork Credits
+# RSDKv4+ Credits
  * ProdNW - Code porting, new functions, other fixes
  * Jd - Video Player, SteamAPI, Discord RPC
  * Elspeth - Graphical FX additions, script parsing additions, other fixes
@@ -119,7 +119,7 @@ https://prodnw.github.io/RSDK-Modding-Wiki-v4-Plus/
   * ~~iOS, Via the App Store~~
   * ~~Android, Via Google Play or Amazon~~ [Sonic 1](https://info.sonicretro.org/Sonic_the_Hedgehog_(2013_game))/[Sonic 2](https://info.sonicretro.org/Sonic_the_Hedgehog_2_(2013))
 
-    * Note that you will have to extract the APK files yourself to find the `Data.RSDK.xml` file in the APK files.
+    * Note that you will have to extract the APK files yourself to find the `Data.RSDK.xml` and rename it to `Data.RSDK`.
 
 Even if your platform isn't supported by the official releases, you **must** buy or officially download it for the assets (you don't need to run the official release, you just need the game assets). See [here](https://rsdkmodding.com/Guides/Games/Sonic1-2/Datapack/) for a guide on how to find the required assets from your legally obtained copy/copies of the game(s).
 
@@ -187,8 +187,8 @@ Install the following dependencies: then follow the [compilation steps below](#c
 #### TODO - apk
   - **apk (Alpine/PostmarketOS)** `sudo apk add `
 
-### Android
-Follow the android build instructions [here.](./dependencies/android/README.md)
+### ~~Android~~
+nope - ChungWorks dev.
 
 ## Compiling
 
@@ -259,4 +259,6 @@ You can find the FAQ [here](./FAQ.md).
 * Everyone in the [Retro Engine Modding Server](https://dc.railgun.works/retroengine) for being supportive of me and for giving me a place to show off these things that I've found.
 
 # Contact:
-Join the [Retro Engine Modding Discord Server](https://dc.railgun.works/retroengine) for any extra questions you may need to know about the decompilation or modding it.
+~~Join the [Retro Engine Modding Discord Server](https://dc.railgun.works/retroengine) for any extra questions you may need to know about the decompilation or modding it.~~
+
+If you are using this repository and NOT the actual RSDKv4+ repo, we can't help ya since we stated to not use this repo for personal use:P
