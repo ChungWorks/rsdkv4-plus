@@ -116,9 +116,10 @@ https://prodnw.github.io/RSDK-Modding-Wiki-v4-Plus/
     * Via Steam, from [Sonic Origins](https://store.steampowered.com/app/1794960)
     * Via the Epic Games Store, from [Sonic Origins](https://store.epicgames.com/en-US/p/sonic-origins)
   * Nintendo Switch, from [Sonic Origins on the eShop](https://www.nintendo.com/games/detail/sonic-origins-switch/)
-  * iOS, Via the App Store
-  * Android, Via Google Play or Amazon
-    * Note that the mobile releases have been delisted. However, if you have downloaded one of these releases in the past, you can redownload it at any time in your device or store account's purchase history.
+  * ~~iOS, Via the App Store~~
+  * ~~Android, Via Google Play or Amazon~~ [Sonic 1](https://info.sonicretro.org/Sonic_the_Hedgehog_(2013_game))/[Sonic 2](https://info.sonicretro.org/Sonic_the_Hedgehog_2_(2013))
+
+    * Note that you will have to extract the APK files yourself to find the `Data.RSDK.xml` file in the APK files.
 
 Even if your platform isn't supported by the official releases, you **must** buy or officially download it for the assets (you don't need to run the official release, you just need the game assets). See [here](https://rsdkmodding.com/Guides/Games/Sonic1-2/Datapack/) for a guide on how to find the required assets from your legally obtained copy/copies of the game(s).
 

@@ -1,4 +1,4 @@
-name: Build RSDKv4 Plus
+name: Build RSDKv4+ Plus
 
 on:
   push:
@@ -21,7 +21,7 @@ on:
          description: 'Windows (x32)'
        linux: 
          type: boolean
-         description: 'Linux'
+         description: 'Linux (Standard Executable)'
        android: 
          type: boolean
          description: 'Android'
