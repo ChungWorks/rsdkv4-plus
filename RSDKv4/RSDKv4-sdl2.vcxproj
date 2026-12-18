@@ -27,7 +27,7 @@
     <ProjectName>RSDKv4-sdl2</ProjectName>
   </PropertyGroup>
   <PropertyGroup Label="CMakeVariables">
-    <RetroIconName>Icons\PC\ERZC.ico</RetroIconName>
+    <RetroIconName>Icons\PC\Decomp.ico</RetroIconName>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
