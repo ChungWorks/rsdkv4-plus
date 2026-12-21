@@ -10,3 +10,6 @@
 [submodule "dependencies/all/asio"]
 	path = dependencies/all/asio
 	url = https://github.com/chriskohlhoff/asio.git
+[submodule "dependencies/all/discord-game-sdk"]
+	path = dependencies/all/discord-game-sdk
+	url = https://git.chungusstudios.ca/ChungWorks/Discord-Game-SDK.git

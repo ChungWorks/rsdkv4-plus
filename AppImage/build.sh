@@ -14,7 +14,7 @@ read NAME
 printf "${RESET}\n"
 
 # make the .DirIcon symlink
-cp -f "../RSDKv4/Icons/Linux/$NAME" "./AppDir/RSDKv4-Decomp-Icon.svg"
+cp -f "../RSDKv4/Icons/Linux/$NAME" "./AppDir/Decomp.svg"
 rm "./AppDir/.DirIcon"
 
 # build it
